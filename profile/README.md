@@ -21,21 +21,23 @@ Together, these components provide a complete webbased solution.
 ## 📊 Project Management & Documentation
 
 This project was developed using structured planning, documentation, and reporting practices.
-Documentation includes:
+Supporting documentation for the ClassMate project is available in the public documentation repository.
 
-- Meeting minutes  
-- Project status reports  
-- Sprint planning and task tracking  
-- System design and architecture documentation  
+### 📁 Documentation Categories
 
-### 📁 Public Documentation
+- [Planning](https://github.com/ClassMate3000/classmate-docs/tree/main/planning)  
+  Project vision, requirements, user stories, and foundational planning materials
 
-- 📄 [Project Overview](https://github.com/ClassMate3000/classmate-docs)
-- 📝 Meeting Minutes
-- 📊 Status Reports
-- 🧠 System Architecture & Design
+- [System Design](https://github.com/ClassMate3000/classmate-docs/tree/main/design)  
+  Architecture, diagrams, and technical design of the system
 
-> Documentation includes detailed records of project progress, team coordination, and system design decisions.
+- [Execution](https://github.com/ClassMate3000/classmate-docs/tree/main/execution)  
+  Product planning, backlog management, and development workflow
+
+- [Reports](https://github.com/ClassMate3000/classmate-docs/tree/main/reports)  
+  Status reports and selected meeting minutes documenting progress
+
+These documents reflect the planning, design, development, and coordination efforts behind the ClassMate system.
 
 ---
 
